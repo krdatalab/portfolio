@@ -1,19 +1,19 @@
 export default function SkillsWidget({ title, content, skills }) {
   return (
     <section
-      className="rounded-xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-zinc-900"
+      className="rounded-xl border border-zinc-200 bg-white p-4 shadow-sm dark:border-white/10 dark:bg-zinc-900"
       data-testid="skillsWidget"
     >
       <h2 className="text-base font-semibold text-zinc-950 dark:text-white" data-testid="skillsWidgetTitle">
         {title}
       </h2>
-      <p className="mt-1 text-xs leading-5 text-zinc-500 dark:text-zinc-400" data-testid="skillsWidgetContent">
+      <p className="mt-1 text-xs leading-4 text-zinc-500 dark:text-zinc-400" data-testid="skillsWidgetContent">
         {content}
       </p>
-      <ul className="mt-3">
+      <ul className="mt-2">
         {skills.map((skill, index) => (
           <li
-            className="border-t border-zinc-100 py-3 first:border-0 dark:border-white/10"
+            className="border-t border-zinc-100 py-2 first:border-0 dark:border-white/10"
             key={skill.name}
             data-testid={`skillsWidgetItem${index}`}
           >
@@ -28,7 +28,7 @@ export default function SkillsWidget({ title, content, skills }) {
               <span className="text-xs tabular-nums text-zinc-500 dark:text-zinc-400">{skill.proficiency}%</span>
             </div>
             <span
-              className="mt-2 block h-1.5 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800"
+              className="mt-1.5 block h-1.5 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800"
               role="meter"
               aria-label={`${skill.name} proficiency`}
               aria-valuemin="0"

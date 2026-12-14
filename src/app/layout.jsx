@@ -1,5 +1,4 @@
 import { Roboto } from "next/font/google";
-import Link from "next/link";
 import ThemeProvider from "../components/ThemeContext";
 import Navbar from "../components/Navbar";
 import ThemeSwitcher from "../components/ThemeSwitcher";
@@ -26,7 +25,7 @@ const navOptions = [
 ];
 
 const footerLinks = [
-  { title: "Email", url: "mailto:kbr820@ensign.edu" },
+  { title: "Email", url: "mailto:kirtibr@ensign.edu" },
   { title: "Phone", url: "tel:+14353156311" },
 ];
 
@@ -36,13 +35,6 @@ export default function RootLayout({ children }) {
       <body className={roboto.className}>
         <ThemeProvider>
           <header className="mx-auto mb-7 flex w-full max-w-[1100px] items-center justify-between gap-4 px-5 pt-5 sm:px-8 lg:px-10">
-            <Link
-              href="/"
-              className="shrink-0 text-sm font-semibold tracking-tight text-zinc-900 dark:text-white"
-              aria-label="Kirti Bandana Ram home"
-            >
-              Kirti Bandana Ram<span className="text-[color:var(--accent)]">.</span>
-            </Link>
             <div className="flex items-center gap-3 sm:gap-5">
               <Navbar options={navOptions} />
               <ThemeSwitcher />

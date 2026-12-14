@@ -37,6 +37,8 @@ const articles = [
   },
 ];
 
+const latestArticles = [...articles].sort((a, b) => b.dateTime.localeCompare(a.dateTime));
+
 const skills = [
   { name: "Python", icon: "/portfolio/javascript.png", proficiency: 30 },
   { name: "SQL", icon: "/portfolio/gt.png", proficiency: 20 },
@@ -47,43 +49,37 @@ const skills = [
 
 export default function Home() {
   return (
-    <main className="mx-auto grid w-full max-w-[1100px] grid-cols-1 gap-12 px-5 pb-16 pt-3 sm:px-8 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-14 lg:px-10">
+    <main className="mx-auto grid w-full max-w-[1200px] grid-cols-1 gap-8 px-5 pb-16 pt-3 sm:px-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:px-10">
       <section className="min-w-0" aria-labelledby="intro-title">
-        <div className="mb-12 flex flex-col items-start">
+        <div className="mb-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-6">
           <img
-            className="mb-5 h-14 w-14 rounded-full border-2 border-white object-cover shadow-sm dark:border-zinc-800"
+            className="h-40 w-40 shrink-0 rounded-full border-2 border-white object-cover shadow-sm dark:border-zinc-800"
             src="/portfolio/KR.jpeg"
             alt="Kirti Bandana Ram"
-            width="56"
-            height="56"
+            width="160"
+            height="160"
           />
-          <p className="mb-2 text-sm font-medium text-zinc-500 dark:text-zinc-400">
-            Business Intelligence Engineering student
-          </p>
-          <h1
-            id="intro-title"
-            className="max-w-2xl text-left text-4xl font-bold tracking-tight text-zinc-950 dark:text-white sm:text-5xl"
-          >
-            Kirti Bandana Ram
-          </h1>
-          <p className="mt-4 max-w-2xl text-left text-base leading-7 text-zinc-600 dark:text-zinc-300">
-            Detail-oriented professional combining education, research, laboratory science, data analysis, and
-            administrative support.
-          </p>
-          <nav className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm" aria-label="Profile links">
+          <div className="min-w-0">
+            <p className="mb-2 text-sm font-medium text-zinc-500 dark:text-zinc-400">
+              Business Intelligence Engineering student
+            </p>
+            <h1
+              id="intro-title"
+              className="max-w-2xl text-left text-4xl font-bold tracking-tight text-zinc-950 dark:text-white sm:text-5xl"
+            >
+              Kirti Bandana Ram
+            </h1>
             <a
-              className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-[color:var(--accent-hover)] dark:text-zinc-300 dark:decoration-zinc-600"
-              href="mailto:kbr820@ensign.edu"
+              className="mt-2 inline-block text-sm font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-[color:var(--accent-hover)] dark:text-zinc-300 dark:decoration-zinc-600"
+              href="mailto:kirtibr@ensign.edu"
             >
-              Email
+              kirtibr@ensign.edu
             </a>
-            <Link
-              className="font-medium text-zinc-600 underline decoration-zinc-300 underline-offset-4 transition hover:text-[color:var(--accent-hover)] dark:text-zinc-300 dark:decoration-zinc-600"
-              href="/about"
-            >
-              About me
-            </Link>
-          </nav>
+            <p className="mt-3 max-w-2xl text-left text-base leading-7 text-zinc-600 dark:text-zinc-300">
+              Detail-oriented professional combining education, research, laboratory science, data analysis, and
+              administrative support.
+            </p>
+          </div>
         </div>
 
         <section aria-labelledby="latest-title">
@@ -99,7 +95,7 @@ export default function Home() {
             </Link>
           </div>
           <div className="divide-y divide-zinc-200 dark:divide-white/10">
-            {articles.map((article) => (
+            {latestArticles.map((article) => (
               <ArticleCard key={article.title} {...article} />
             ))}
           </div>
