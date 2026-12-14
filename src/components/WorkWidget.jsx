@@ -1,32 +1,35 @@
 export default function WorkWidget({ title, content, experiences }) {
   return (
     <section
-      className="rounded-xl border border-zinc-200 bg-white p-4 shadow-sm dark:border-white/10 dark:bg-zinc-900"
+      className="rounded-xl border border-zinc-200 bg-white p-3 shadow-sm dark:border-white/10 dark:bg-zinc-900"
       data-testid="workWidget"
     >
-      <h2 className="text-base font-semibold text-zinc-950 dark:text-white" data-testid="workWidgetTitle">{title}</h2>
-      <p className="mt-1 text-xs leading-4 text-zinc-500 dark:text-zinc-400" data-testid="workWidgetContent">{content}</p>
-      <ul className="mt-2">
+      <h2 className="text-base font-semibold text-zinc-950 dark:text-white" data-testid="workWidgetTitle">
+        {title}
+      </h2>
+      <p className="mt-0.5 text-xs leading-4 text-zinc-500 dark:text-zinc-400" data-testid="workWidgetContent">
+        {content}
+      </p>
+      <ul className="mt-1">
         {experiences.map((experience, index) => (
           <li
-            className="flex items-center gap-3 border-t border-zinc-100 py-2 first:border-0 dark:border-white/10"
+            className="flex items-start gap-2 border-t border-zinc-100 py-1 first:border-0 dark:border-white/10"
             key={experience.organization}
             data-testid={`workWidgetItem${index}`}
           >
-            <img
-              className="h-8 w-8 shrink-0 rounded-lg bg-zinc-50 object-contain p-1 dark:bg-zinc-800"
-              src={experience.logo}
-              alt={`${experience.organization} logo`}
-              width="32"
-              height="32"
-            />
+            <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[var(--skill-accent)]" aria-hidden="true" />
             <div className="min-w-0">
-              <h3 className="truncate text-sm font-semibold text-zinc-900 dark:text-zinc-100" data-testid={`workWidgetItemTitle${index}`}>
+              <h3
+                className="truncate text-sm font-semibold text-zinc-900 dark:text-zinc-100"
+                data-testid={`workWidgetItemTitle${index}`}
+              >
                 {experience.organization}
               </h3>
               <div className="mt-0.5 flex flex-wrap gap-x-2 text-xs leading-5 text-zinc-500 dark:text-zinc-400">
                 <span data-testid={`workWidgetItemContent${index}`}>{experience.jobTitle}</span>
-                <span data-testid={`workWidgetItemDates${index}`}>{experience.startYear} – {experience.endYear || "current"}</span>
+                <span data-testid={`workWidgetItemDates${index}`}>
+                  {experience.startYear} – {experience.endYear || "current"}
+                </span>
               </div>
             </div>
           </li>

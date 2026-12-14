@@ -9,7 +9,7 @@ export const experiences = [
   {
     organization: "Brigham Young University",
     jobTitle: "Research Assistant",
-    startYear: "2024",
+    startYear: "2023",
     endYear: "2025",
     logo: "/portfolio/ensign.svg",
   },

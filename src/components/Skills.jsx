@@ -1,9 +1,9 @@
 const SKILLS = [
-  { name: "Python", level: "Analytical use", percent: 30, icon: "/portfolio/javascript.png" },
-  { name: "SQL", level: "Server and data analysis", percent: 20, icon: "/portfolio/gt.png" },
-  { name: "Power BI", level: "Visualization", percent: 20, icon: "/portfolio/blu.png" },
-  { name: "Tableau", level: "Visualization", percent: 20, icon: "/portfolio/html5.png" },
-  { name: "GitHub", level: "Version control", percent: 20, icon: "/portfolio/uses/github.svg" },
+  { name: "Python", level: "Analytical use", percent: 30, icon: "/portfolio/python.svg" },
+  { name: "SQL", level: "Server and data analysis", percent: 20, icon: "/portfolio/sql.svg" },
+  { name: "Power BI", level: "Visualization", percent: 20, icon: "/portfolio/powerbi.svg" },
+  { name: "Tableau", level: "Visualization", percent: 20, icon: "/portfolio/tableau.svg" },
+  { name: "GitHub", level: "Version control", percent: 20, icon: "/portfolio/github.svg" },
 ];
 
 const SkillItem = ({ name, level, percent, icon }) => (

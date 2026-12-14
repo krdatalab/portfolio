@@ -10,7 +10,7 @@ const projects = [
     name: "Accessible Canvas Learning",
     logo: "/portfolio/html5.png",
     content:
-      "Adapted institute materials into structured Canvas courses and assessment questions using HTML, with clear content for judiciary-impacted learners.",
+      "Adapted institute manuals into structured Canvas lessons and assessment questions for judiciary-impacted learners. Used AI-assisted HTML and carefully reviewed, edited, and published content for clarity and alignment with course objectives.",
     link: "mailto:kirtibr@ensign.edu",
   },
   {

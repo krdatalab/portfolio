@@ -27,9 +27,10 @@ export default function About() {
             progress reporting.
           </p>
           <p>
-            My work has included developing accessible Canvas instruction, teaching chemistry and science, maintaining
-            laboratory safety, managing research reports and milestones, and supporting healthcare outreach. I value
-            confidentiality, accuracy, and positive relationships.
+            My work has included developing accessible Canvas instruction for judiciary-impacted learners, using
+            AI-assisted HTML to customize lessons and assessments, and reviewing content against course objectives and
+            institute requirements. I also bring experience in chemistry teaching, laboratory safety, research
+            reporting, and healthcare outreach.
           </p>
           <p>
             I hold a BA in Psychology from Brigham Young University–Hawaii and a Post Graduate Diploma in Chemistry from

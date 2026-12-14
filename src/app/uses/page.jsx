@@ -9,22 +9,22 @@ const categories = [
     items: [
       {
         name: "SQL Server",
-        logo: "/portfolio/gt.png",
+        logo: "/portfolio/sql.svg",
         description: "Used for data analysis and supported by professional SQL Server training.",
       },
       {
         name: "Python",
-        logo: "/portfolio/javascript.png",
+        logo: "/portfolio/python.svg",
         description: "Applied to data analysis, algorithms, and data structures.",
       },
       {
         name: "Power BI",
-        logo: "/portfolio/blu.png",
+        logo: "/portfolio/powerbi.svg",
         description: "Used for data visualization and professional reporting.",
       },
       {
         name: "Tableau",
-        logo: "/portfolio/html5.png",
+        logo: "/portfolio/tableau.svg",
         description: "Used to build clear, data-informed visual presentations.",
       },
     ],
@@ -39,7 +39,7 @@ const categories = [
       },
       {
         name: "Google Colab",
-        logo: "/portfolio/uses/terminal.svg",
+        logo: "/portfolio/uses/google-colab.svg",
         description: "Used as a cloud workspace for analytical and data work.",
       },
       {

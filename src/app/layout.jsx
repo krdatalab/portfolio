@@ -24,10 +24,7 @@ const navOptions = [
   { label: "Uses", path: "/uses" },
 ];
 
-const footerLinks = [
-  { title: "Email", url: "mailto:kirtibr@ensign.edu" },
-  { title: "Phone", url: "tel:+14353156311" },
-];
+const footerLinks = [];
 
 export default function RootLayout({ children }) {
   return (
